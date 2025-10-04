@@ -1,0 +1,430 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WordPress ENFOLD Redesign - Modern UX & Visual Storytelling</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>tailwind.config={theme:{extend:{colors:{primary:'#57b5e7',secondary:'#8dd3c7'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+    <style>
+        :where([class^="ri-"])::before { content: "\f3c2"; }
+    </style>
+</head>
+<body class="bg-white">
+    <nav class="bg-white shadow-sm border-b border-gray-100 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="font-['Pacifico'] text-2xl text-primary">logo</div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">Services</a>
+                        <a href="#" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">Portfolio</a>
+                        <a href="#" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">About</a>
+                        <a href="#" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">Blog</a>
+                        <a href="#" class="text-gray-700 hover:text-primary px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-blue-600 transition-colors whitespace-nowrap">Get Started</button>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="w-8 h-8 flex items-center justify-center text-gray-700">
+                        <i class="ri-menu-line ri-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-100">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#" class="text-gray-700 hover:text-primary block px-3 py-2 text-base font-medium">Services</a>
+                <a href="#" class="text-gray-700 hover:text-primary block px-3 py-2 text-base font-medium">Portfolio</a>
+                <a href="#" class="text-gray-700 hover:text-primary block px-3 py-2 text-base font-medium">About</a>
+                <a href="#" class="text-gray-700 hover:text-primary block px-3 py-2 text-base font-medium">Blog</a>
+                <a href="#" class="text-gray-700 hover:text-primary block px-3 py-2 text-base font-medium">Contact</a>
+                <div class="px-3 py-2">
+                    <button class="w-full bg-primary text-white px-6 py-2 !rounded-button hover:bg-blue-600 transition-colors whitespace-nowrap">Get Started</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen flex items-center bg-gradient-to-br from-blue-50 to-white overflow-hidden">
+        <div class="absolute inset-0" style="background-image: url('https://readdy.ai/api/search-image?query=Modern%20web%20design%20workspace%20with%20clean%20minimalist%20aesthetic%2C%20professional%20developer%20environment%2C%20soft%20natural%20lighting%2C%20contemporary%20office%20setup%20with%20multiple%20monitors%20displaying%20elegant%20website%20interfaces%2C%20subtle%20blue%20and%20white%20color%20scheme%2C%20sophisticated%20technology%20workspace%2C%20high-end%20design%20studio%20atmosphere%2C%20premium%20quality%20professional%20photography&width=1920&height=1080&seq=hero-bg-001&orientation=landscape'); background-size: cover; background-position: center; opacity: 0.1;"></div>
+        <div class="relative w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="text-left">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6">
+                        Transform Your WordPress Site Into a 
+                        <span class="text-primary">User-First Experience</span>
+                    </h1>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        Complete ENFOLD theme redesign with mobile-first approach, intuitive navigation, and stunning infographics that make complex content instantly understandable.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-primary text-white px-8 py-4 !rounded-button hover:bg-blue-600 transition-colors text-lg font-semibold whitespace-nowrap">
+                            View Sample Page
+                        </button>
+                        <button class="border-2 border-gray-300 text-gray-700 px-8 py-4 !rounded-button hover:border-primary hover:text-primary transition-colors text-lg font-semibold whitespace-nowrap">
+                            See Portfolio
+                        </button>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://readdy.ai/api/search-image?query=Professional%20website%20redesign%20mockup%20showing%20before%20and%20after%20transformation%2C%20modern%20responsive%20web%20design%20on%20multiple%20devices%20including%20desktop%2C%20tablet%20and%20mobile%2C%20clean%20user%20interface%20with%20beautiful%20typography%20and%20navigation%2C%20WordPress%20ENFOLD%20theme%20customization%20showcase%2C%20premium%20web%20development%20portfolio%20piece&width=600&height=500&seq=hero-img-001&orientation=landscape" alt="Website Redesign Showcase" class="w-full h-auto rounded-xl shadow-2xl object-top">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Complete WordPress Transformation</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">From complex content to engaging user experiences - we redesign every aspect of your ENFOLD-powered site for maximum impact and usability.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-xl mb-6">
+                        <i class="ri-smartphone-line ri-2x text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Mobile-First Design</h3>
+                    <p class="text-gray-600 leading-relaxed">Flawless responsive design that prioritizes mobile experience while maintaining desktop elegance. Every interaction optimized for touch.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 flex items-center justify-center bg-secondary/10 rounded-xl mb-6">
+                        <i class="ri-navigation-line ri-2x text-secondary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Intuitive Navigation</h3>
+                    <p class="text-gray-600 leading-relaxed">Streamlined menus and breadcrumbs ensure no information is more than three clicks away. Clear paths to every piece of content.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 flex items-center justify-center bg-yellow-100 rounded-xl mb-6">
+                        <i class="ri-bar-chart-line ri-2x text-yellow-600"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Custom Infographics</h3>
+                    <p class="text-gray-600 leading-relaxed">Bespoke visual storytelling that transforms complex ideas into instantly understandable graphics and interactive charts.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 flex items-center justify-center bg-red-100 rounded-xl mb-6">
+                        <i class="ri-layout-line ri-2x text-red-500"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">ENFOLD Layout Builder</h3>
+                    <p class="text-gray-600 leading-relaxed">Complete template redesign while preserving native Layout Builder functionality for easy content management.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary/10 rounded-xl mb-6">
+                        <i class="ri-search-eye-line ri-2x text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">SEO Enhancement</h3>
+                    <p class="text-gray-600 leading-relaxed">Preserve and enhance AI-SEO settings with improved semantic structure and strategic internal linking patterns.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="w-16 h-16 flex items-center justify-center bg-secondary/10 rounded-xl mb-6">
+                        <i class="ri-file-text-line ri-2x text-secondary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Complete Documentation</h3>
+                    <p class="text-gray-600 leading-relaxed">Comprehensive handoff documentation and graphics pack to empower your content team for ongoing success.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Project Scope & Deliverables</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">A comprehensive transformation covering every aspect of your WordPress site, from design to documentation.</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="space-y-8">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 flex items-center justify-center bg-primary text-white rounded-full flex-shrink-0 mt-1">
+                                <span class="text-sm font-bold">1</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Complete Site Rebuild</h3>
+                                <p class="text-gray-600">Redesign all 70 pages and 150 blog posts with modern templates while maintaining ENFOLD Layout Builder compatibility.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 flex items-center justify-center bg-secondary text-white rounded-full flex-shrink-0 mt-1">
+                                <span class="text-sm font-bold">2</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Graphics Package</h3>
+                                <p class="text-gray-600">Custom infographics in SVG/PNG formats plus source files for future editing and brand consistency.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 flex items-center justify-center bg-yellow-600 text-white rounded-full flex-shrink-0 mt-1">
+                                <span class="text-sm font-bold">3</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Team Documentation</h3>
+                                <p class="text-gray-600">Comprehensive handoff guide enabling your content team to maintain and expand the redesigned site.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 flex items-center justify-center bg-red-500 text-white rounded-full flex-shrink-0 mt-1">
+                                <span class="text-sm font-bold">4</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Style Sample Page</h3>
+                                <p class="text-gray-600">One randomly selected page redesigned first as a style guide and approval checkpoint before full rollout.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <img src="https://readdy.ai/api/search-image?query=Professional%20web%20development%20workflow%20diagram%20showing%20project%20phases%20from%20design%20to%20deployment%2C%20modern%20infographic%20style%20with%20clean%20icons%20and%20arrows%2C%20WordPress%20development%20process%20visualization%2C%20project%20management%20timeline%20with%20milestones%2C%20premium%20business%20illustration&width=600&height=500&seq=workflow-001&orientation=landscape" alt="Project Workflow" class="w-full h-auto rounded-xl shadow-lg object-top">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">ENFOLD Expertise & Portfolio</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Three decades of collaboration experience with a focus on mobile UX and visual storytelling that converts.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <img src="https://readdy.ai/api/search-image?query=Modern%20responsive%20website%20design%20showcase%20on%20multiple%20devices%2C%20clean%20corporate%20website%20with%20excellent%20mobile%20interface%2C%20professional%20WordPress%20theme%20customization%2C%20beautiful%20typography%20and%20navigation%2C%20premium%20web%20design%20portfolio%20piece&width=400&height=250&seq=portfolio-001&orientation=landscape" alt="Corporate Website Redesign" class="w-full h-48 object-top">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Corporate Website Redesign</h3>
+                        <p class="text-gray-600 mb-4">Complete ENFOLD transformation for 85-page corporate site with custom infographics and mobile-first approach.</p>
+                        <div class="flex items-center text-primary font-medium">
+                            <span>View Case Study</span>
+                            <i class="ri-arrow-right-line ml-2"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <img src="https://readdy.ai/api/search-image?query=E-commerce%20website%20design%20with%20beautiful%20product%20showcases%2C%20modern%20online%20store%20interface%20with%20excellent%20user%20experience%2C%20responsive%20shopping%20website%20design%2C%20clean%20product%20catalog%20and%20checkout%20flow%2C%20professional%20retail%20web%20design&width=400&height=250&seq=portfolio-002&orientation=landscape" alt="E-commerce Platform" class="w-full h-48 object-top">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">E-commerce Platform</h3>
+                        <p class="text-gray-600 mb-4">Mobile-optimized shopping experience with interactive product visualizations and streamlined checkout flow.</p>
+                        <div class="flex items-center text-primary font-medium">
+                            <span>View Case Study</span>
+                            <i class="ri-arrow-right-line ml-2"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <img src="https://readdy.ai/api/search-image?query=Educational%20website%20design%20with%20engaging%20learning%20interface%2C%20modern%20online%20education%20platform%2C%20interactive%20course%20content%20presentation%2C%20clean%20academic%20website%20layout%2C%20professional%20educational%20web%20design&width=400&height=250&seq=portfolio-003&orientation=landscape" alt="Educational Platform" class="w-full h-48 object-top">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Educational Platform</h3>
+                        <p class="text-gray-600 mb-4">Complex learning content transformed into engaging visual experiences with interactive charts and progress tracking.</p>
+                        <div class="flex items-center text-primary font-medium">
+                            <span>View Case Study</span>
+                            <i class="ri-arrow-right-line ml-2"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <button class="bg-primary text-white px-8 py-4 !rounded-button hover:bg-blue-600 transition-colors text-lg font-semibold whitespace-nowrap">
+                    View Complete Portfolio
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Why Choose Our ENFOLD Expertise</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">Specialized knowledge in WordPress optimization, mobile UX, and visual storytelling that drives results.</p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://readdy.ai/api/search-image?query=Professional%20web%20developer%20working%20on%20WordPress%20ENFOLD%20theme%20customization%2C%20modern%20development%20workspace%20with%20multiple%20monitors%20showing%20code%20and%20design%20interfaces%2C%20expert%20developer%20focused%20on%20responsive%20web%20design%2C%20premium%20technology%20workspace&width=600&height=400&seq=expertise-001&orientation=landscape" alt="ENFOLD Development Expertise" class="w-full h-auto rounded-xl shadow-lg object-top">
+                </div>
+                
+                <div class="space-y-8">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 flex items-center justify-center bg-primary/10 rounded-xl flex-shrink-0">
+                            <i class="ri-award-line ri-xl text-primary"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">30 Years Experience</h3>
+                            <p class="text-gray-600">Three decades of collaborative web development with a proven track record of successful long-term partnerships.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 flex items-center justify-center bg-secondary/10 rounded-xl flex-shrink-0">
+                            <i class="ri-mobile-download-line ri-xl text-secondary"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Mobile-First Specialist</h3>
+                            <p class="text-gray-600">Expert in creating responsive designs that prioritize mobile experience without compromising desktop functionality.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 flex items-center justify-center bg-yellow-100 rounded-xl flex-shrink-0">
+                            <i class="ri-palette-line ri-xl text-yellow-600"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Visual Storytelling</h3>
+                            <p class="text-gray-600">Transform complex content into engaging visuals that communicate your message instantly and effectively.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-4">
+                        <div class="w-12 h-12 flex items-center justify-center bg-red-100 rounded-xl flex-shrink-0">
+                            <i class="ri-customer-service-line ri-xl text-red-500"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Fair & Prompt Service</h3>
+                            <p class="text-gray-600">Committed to fair pricing, prompt feedback, and building long-term relationships based on mutual success.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-primary text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Transform Your WordPress Site?</h2>
+            <p class="text-xl mb-8 opacity-90">Let's start with a sample page to showcase the potential of your redesigned ENFOLD site. Share your staging access and we'll create a compelling style guide for your approval.</p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-white text-primary px-8 py-4 !rounded-button hover:bg-gray-100 transition-colors text-lg font-semibold whitespace-nowrap">
+                    Request Sample Page
+                </button>
+                <button class="border-2 border-white text-white px-8 py-4 !rounded-button hover:bg-white hover:text-primary transition-colors text-lg font-semibold whitespace-nowrap">
+                    Schedule Consultation
+                </button>
+            </div>
+            
+            <div class="mt-12 grid md:grid-cols-3 gap-8 text-center">
+                <div>
+                    <div class="text-3xl font-bold mb-2">70+</div>
+                    <div class="opacity-90">Pages Redesigned</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-bold mb-2">150+</div>
+                    <div class="opacity-90">Blog Posts Optimized</div>
+                </div>
+                <div class="text-3xl font-bold mb-2">3</div>
+                    <div class="opacity-90">Click Maximum</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <div class="font-['Pacifico'] text-2xl text-primary mb-4">logo</div>
+                    <p class="text-gray-300 mb-6 max-w-md">Transforming WordPress sites into user-first experiences with mobile-optimized design and engaging visual storytelling.</p>
+                    <div class="flex space-x-4">
+                        <div class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary transition-colors cursor-pointer">
+                            <i class="ri-twitter-line"></i>
+                        </div>
+                        <div class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary transition-colors cursor-pointer">
+                            <i class="ri-linkedin-line"></i>
+                        </div>
+                        <div class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary transition-colors cursor-pointer">
+                            <i class="ri-github-line"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-white transition-colors">ENFOLD Redesign</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Mobile Optimization</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Custom Infographics</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">SEO Enhancement</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contact</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-2">
+                                <i class="ri-mail-line"></i>
+                            </div>
+                            hello@example.com
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-2">
+                                <i class="ri-phone-line"></i>
+                            </div>
+                            +1 (555) 123-4567
+                        </li>
+                        <li class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-2">
+                                <i class="ri-map-pin-line"></i>
+                            </div>
+                            San Francisco, CA
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 WordPress ENFOLD Specialists. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script id="mobile-menu-toggle">
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            mobileMenuButton.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+        });
+    </script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = '92bCUjTGLhPIH_f3OEGcwA';
+    window.host = 'readdy.ai';
+</script>
+</body>
+</html>
